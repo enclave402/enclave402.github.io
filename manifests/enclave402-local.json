@@ -26,18 +26,6 @@
       "utm": false
     },
     {
-      "id": "narrative-token-ssot",
-      "title": "Narrative Token SSOT",
-      "summary": "Character names as build-time tokens, so AI agents can't drift them. One registry file for every name in your scenes and prompts.",
-      "type": "repo",
-      "lane": "agents",
-      "url": "https://github.com/enclave402/narrative-token-ssot",
-      "price": "free",
-      "label": "Free · MIT",
-      "cta": "GitHub →",
-      "utm": false
-    },
-    {
       "id": "audhd-screener",
       "title": "AuDHD Screener",
       "summary": "A free self-report screener built on open-access measures. It runs in your browser and is a starting point, not a diagnosis.",
