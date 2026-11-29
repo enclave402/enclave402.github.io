@@ -81,7 +81,7 @@ const tpl = readFileSync('templates/index.html', 'utf8');
 const from = tpl.indexOf('  <h2>');
 const to = tpl.indexOf('  <h2>About</h2>');
 writeFileSync('index.html', tpl.slice(0, from) + sections + '\n' + tpl.slice(to));
-writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>${cfg.site}/</loc></url>\n</urlset>\n`);
+writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>${cfg.site}/</loc></url>\n  <url><loc>${cfg.site}/mission/</loc></url>\n</urlset>\n`);
 writeFileSync('llms.txt', '# Enclave402\n\n> Resource hub for Oliver Haughton (Coach Hype): tools for ADHD and AuDHD adults, and for people building with AI agents.\n\n' +
   cfg.lanes.map((l) => `## ${l.title}\n\n` + items.filter((i) => i.lane === l.id).sort(order).map((i) => `- [${i.title}](${i.url}): ${plain(i.summary)}`).join('\n')).join('\n\n') + '\n');
 console.log(`built ${items.length} cards`);
